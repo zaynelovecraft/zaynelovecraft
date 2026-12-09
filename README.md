@@ -13,11 +13,11 @@ Outside of work, I build open-source AI agent workspaces, MCP servers, CLI utili
 ### 📝 Latest Writing ([zaynelovecraft.com/articles](https://www.zaynelovecraft.com/articles))
 
 <!-- BLOG-POST-LIST:START -->
+- **[AI Code Review Bottleneck: Stopping Test Slop in Next.js](https://www.zaynelovecraft.com/articles/ai-code-review-bottleneck-test-slop-nextjs)** — `AI` · Dec 9, 2026
 - **[Why I Canceled All My AI Subscriptions for Google AI](https://www.zaynelovecraft.com/articles/why-i-canceled-my-ai-subscriptions-for-google)** — `AI` · Nov 13, 2026
 - **[Why Next.js Is Still the Best Frontend Framework in 2026](https://www.zaynelovecraft.com/articles/why-nextjs-is-still-the-best-frontend-framework)** — `Architecture` · Nov 12, 2026
 - **[Vibe Coding to Production: AI Guardrails in Next.js 16](https://www.zaynelovecraft.com/articles/vibe-coding-guardrails-ai-coding-agents-nextjs)** — `AI` · Nov 12, 2026
 - **[Top 10 AI Tools to Build With Today (and How to Use Them)](https://www.zaynelovecraft.com/articles/top-10-ai-tools-to-build-with)** — `AI` · Oct 31, 2026
-- **[Generative Engine Optimization (GEO) & CWV Gates in Next.js](https://www.zaynelovecraft.com/articles/generative-engine-optimization-geo-audit-nextjs-cwv)** — `Technical SEO` · Oct 31, 2026
 <!-- BLOG-POST-LIST:END -->
 
 ### ⚡ Latest Engineering Field Notes ([zaynelovecraft/til](https://github.com/zaynelovecraft/til))
