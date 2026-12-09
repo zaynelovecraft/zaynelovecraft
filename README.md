@@ -23,11 +23,11 @@ Outside of work, I build open-source AI agent workspaces, MCP servers, CLI utili
 ### ⚡ Latest Engineering Field Notes ([zaynelovecraft/til](https://github.com/zaynelovecraft/til))
 
 <!-- RECENT-TILS:START -->
+- **[Fixing "Duplicate without user-selected canonical" on `/llms-full.txt`](https://github.com/zaynelovecraft/til/blob/main/performance-seo/canonical-link-header-for-llms-full-txt.md)** — `Core Web Vitals & Technical SEO` · *2026-12-09*
+- **[Migrating from Deprecated `priority` to `preload` + `fetchPriority` in Next.js 16](https://github.com/zaynelovecraft/til/blob/main/nextjs/nextjs-16-image-preload-replaces-priority.md)** — `Next.js & App Router` · *2026-12-09*
+- **[Stopping AI-Generated "Test Slop" with an `AGENTS.md` Testing Contract](https://github.com/zaynelovecraft/til/blob/main/ai-mcp/stopping-ai-test-slop-with-agents-md-contracts.md)** — `AI Systems & MCP Servers` · *2026-12-09*
 - **[Streaming Unawaited Server Promises Across RSC -> Client Boundaries with `use()`](https://github.com/zaynelovecraft/til/blob/main/nextjs/passing-promises-across-rsc-client-boundaries.md)** — `Next.js & App Router` · *2026-11-20*
 - **[Linking `Person`, `WebSite`, and `BlogPosting` Entities in a Single JSON-LD `@graph`](https://github.com/zaynelovecraft/til/blob/main/performance-seo/json-ld-entity-graph-id-linking.md)** — `Core Web Vitals & Technical SEO` · *2026-11-19*
-- **[Isolating Request Cookies from Cached Shells with `'use cache'`](https://github.com/zaynelovecraft/til/blob/main/nextjs/cache-components-use-cache-dynamic-boundaries.md)** — `Next.js & App Router` · *2026-11-18*
-- **[Why `console.log()` Corrupts `stdio` MCP Servers](https://github.com/zaynelovecraft/til/blob/main/ai-mcp/mcp-server-stdout-jsonrpc-corruption.md)** — `AI Systems & MCP Servers` · *2026-11-17*
-- **[Avoiding React 19 SSR Hydration Mismatches with Persisted Zustand Stores](https://github.com/zaynelovecraft/til/blob/main/react-typescript/zustand-ssr-hydration-without-mismatch.md)** — `React 19 & TypeScript` · *2026-11-16*
 <!-- RECENT-TILS:END -->
 
 <sub>Auto-synced from <a href="https://www.zaynelovecraft.com/articles/rss.xml">zaynelovecraft.com/articles/rss.xml</a> and <a href="https://github.com/zaynelovecraft/til">zaynelovecraft/til</a> via GitHub Actions.</sub>
