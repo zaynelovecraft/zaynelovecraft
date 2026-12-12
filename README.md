@@ -13,21 +13,21 @@ Outside of work, I build open-source AI agent workspaces, MCP servers, CLI utili
 ### 📝 Latest Writing ([zaynelovecraft.com/articles](https://www.zaynelovecraft.com/articles))
 
 <!-- BLOG-POST-LIST:START -->
+- **[Next.js Performance: 96–100 Mobile Lighthouse and 60fps](https://www.zaynelovecraft.com/articles/nextjs-60fps-performance-web-workers-typed-arrays)** — `Performance` · Dec 12, 2026
 - **[AI Code Review Bottleneck: Stopping Test Slop in Next.js](https://www.zaynelovecraft.com/articles/ai-code-review-bottleneck-test-slop-nextjs)** — `AI` · Dec 9, 2026
 - **[Why I Canceled All My AI Subscriptions for Google AI](https://www.zaynelovecraft.com/articles/why-i-canceled-my-ai-subscriptions-for-google)** — `AI` · Nov 13, 2026
 - **[Why Next.js Is Still the Best Frontend Framework in 2026](https://www.zaynelovecraft.com/articles/why-nextjs-is-still-the-best-frontend-framework)** — `Architecture` · Nov 12, 2026
 - **[Vibe Coding to Production: AI Guardrails in Next.js 16](https://www.zaynelovecraft.com/articles/vibe-coding-guardrails-ai-coding-agents-nextjs)** — `AI` · Nov 12, 2026
-- **[Top 10 AI Tools to Build With Today (and How to Use Them)](https://www.zaynelovecraft.com/articles/top-10-ai-tools-to-build-with)** — `AI` · Oct 31, 2026
 <!-- BLOG-POST-LIST:END -->
 
 ### ⚡ Latest Engineering Field Notes ([zaynelovecraft/til](https://github.com/zaynelovecraft/til))
 
 <!-- RECENT-TILS:START -->
+- **[Flattening 2D Grids into Typed Arrays (`Uint8Array` / `Uint16Array`) for 60fps UIs](https://github.com/zaynelovecraft/til/blob/main/react-typescript/flattening-2d-grids-into-typed-arrays.md)** — `React 19 & TypeScript` · *2026-12-12*
+- **[Slicing RSC Props and Cookie-First Auth for Mobile Lighthouse](https://github.com/zaynelovecraft/til/blob/main/performance-seo/slicing-rsc-props-and-cookie-first-auth-for-lighthouse.md)** — `Core Web Vitals & Technical SEO` · *2026-12-12*
 - **[Fixing "Duplicate without user-selected canonical" on `/llms-full.txt`](https://github.com/zaynelovecraft/til/blob/main/performance-seo/canonical-link-header-for-llms-full-txt.md)** — `Core Web Vitals & Technical SEO` · *2026-12-09*
 - **[Migrating from Deprecated `priority` to `preload` + `fetchPriority` in Next.js 16](https://github.com/zaynelovecraft/til/blob/main/nextjs/nextjs-16-image-preload-replaces-priority.md)** — `Next.js & App Router` · *2026-12-09*
 - **[Stopping AI-Generated "Test Slop" with an `AGENTS.md` Testing Contract](https://github.com/zaynelovecraft/til/blob/main/ai-mcp/stopping-ai-test-slop-with-agents-md-contracts.md)** — `AI Systems & MCP Servers` · *2026-12-09*
-- **[Streaming Unawaited Server Promises Across RSC -> Client Boundaries with `use()`](https://github.com/zaynelovecraft/til/blob/main/nextjs/passing-promises-across-rsc-client-boundaries.md)** — `Next.js & App Router` · *2026-11-20*
-- **[Linking `Person`, `WebSite`, and `BlogPosting` Entities in a Single JSON-LD `@graph`](https://github.com/zaynelovecraft/til/blob/main/performance-seo/json-ld-entity-graph-id-linking.md)** — `Core Web Vitals & Technical SEO` · *2026-11-19*
 <!-- RECENT-TILS:END -->
 
 <sub>Auto-synced from <a href="https://www.zaynelovecraft.com/articles/rss.xml">zaynelovecraft.com/articles/rss.xml</a> and <a href="https://github.com/zaynelovecraft/til">zaynelovecraft/til</a> via GitHub Actions.</sub>
